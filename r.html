@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<title>Shared truck route · RigRoute</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#0b1625;color:#fff;font:17px/1.45 system-ui,sans-serif;display:flex;justify-content:center}main{width:100%;max-width:480px;padding:24px 18px 40px}
+h1{font-size:25px;line-height:1.2;margin:0 0 6px}p{color:#b4c3d5;margin:0 0 16px}dl{margin:0 0 16px;background:#0f1c2e;border:1px solid #2c4058;border-radius:18px;padding:4px 16px}dl div{padding:11px 0;border-top:1px solid #22344a}dl div:first-child{border:0}dt{color:#b4c3d5;font-size:14px}dd{margin:0;overflow-wrap:anywhere}
+a.b{display:block;text-align:center;background:#1e8e4e;color:#fff;text-decoration:none;font-weight:700;border-radius:14px;padding:16px;margin-bottom:14px}a.b:focus-visible{outline:3px solid #7bf29b;outline-offset:3px}[hidden]{display:none!important}</style></head>
+<body><main><h1 id="h">Opening the shared route…</h1><p id="s"></p><dl id="d" hidden></dl><a class="b" id="o" hidden>Open in RigRoute</a><p id="n" hidden>RigRoute is a truck GPS app for Android. The app plans this route again for your own truck.</p></main>
+<script>
+(function(){
+ var q=function(i){return document.getElementById(i)},code=(location.hash||'').slice(1);
+ function say(h,s){q('h').textContent=h;q('s').textContent=s||''}
+ if(!/^[A-Za-z0-9_-]{22}$/.test(code)){say('This link is not complete','Ask the driver to send it again.');return}
+ q('o').href='intent://r/'+code+'#Intent;scheme=rigroute;package=com.bhullarp.truckermaps;end';
+ function app(){if(/Android/i.test(navigator.userAgent))q('o').hidden=false;q('n').hidden=false}
+ function row(k,v){var w=document.createElement('div'),t=document.createElement('dt'),d=document.createElement('dd');t.textContent=k;d.textContent=v;w.append(t,d);q('d').append(w)}
+ fetch('https://firestore.googleapis.com/v1/projects/truck-maps-na/databases/(default)/documents/sharedRoutes/'+code,{credentials:'omit'}).then(function(r){
+  if(r.status===403||r.status===404){say('This link has ended','Ask the driver to send a new one.');return}
+  if(!r.ok)throw 0;
+  return r.json().then(function(j){var x=JSON.parse(j.fields.route.stringValue);
+   say(String(x.b||'A driver')+' shared a truck route',Math.round(x.d)+' km');
+   if(x.f)row('Start',x.f.l);(x.s||[]).forEach(function(g,i){row('Stop '+(i+1),g.l)});row('End',x.t.l);
+   var a=(x.r||[]).concat((x.z||[]).map(function(z){return z.l}));if(a.length)row('Roads avoided',a.join(', '));if(x.n)row('Note',x.n);
+   q('d').hidden=false;app()})
+ }).catch(function(){say('Shared truck route','The details could not be loaded here. You can still open it in the app.');app()})
+})();
+</script></body></html>
