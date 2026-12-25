@@ -1,52 +1,64 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RigRoute truck GPS — Privacy Policy</title></head>
-<body style="font-family:sans-serif;max-width:760px;margin:24px auto;padding:0 16px;line-height:1.55">
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RigRoute truck GPS — Privacy Policy</title>
+<style>body{font-family:system-ui,sans-serif;max-width:44rem;margin:0 auto;padding:24px 18px 60px;line-height:1.55;color:#17212e;background:#fff}h1{font-size:1.6rem;line-height:1.25}h2{font-size:1.15rem;margin-top:1.8rem}li{margin:.4rem 0}</style></head><body>
 <h1>RigRoute truck GPS — Privacy Policy</h1>
-<p>Last updated: December 22, 2026.</p>
-<p>RigRoute truck GPS is a free truck maps app for the USA and Canada.
-This policy explains what data the app uses and why. There are no ads
-and no sale of personal data.</p>
-<h2>Location</h2>
-<p>With your permission, the app uses your device location to centre the
-map, show places near you, plan routes from where you are, and guide
-navigation. Location is used on the device and sent only as coordinates
-in route/address requests to the routing and search providers below.
-The app does not track or store your location history on a server.</p>
-<h2>Account (optional)</h2>
-<p>You can use the app as a guest with no account; your saved places,
-truck profile, recent destinations and parking reports stay on your
-phone. If you sign in with Google, the app receives your name, email
-address and account ID from Google/Firebase Authentication, and backs
-up your saved places, truck profile, recent destinations and parking
-reports to your own private cloud document (Firebase Firestore) so they
-restore on a new phone. Only your account can read or write that
-document. Deleting your account in the app deletes the cloud backup
-and the sign-in account.</p>
-<h2>Data sent to service providers</h2>
+<p>Last updated: December 25, 2026</p>
+<p>RigRoute truck GPS is a truck navigation app for the USA and Canada. This page says what information the app uses, why, and who receives it. There are no ads, and we do not sell your information.</p>
+
+<h2>Your location</h2>
+<p>With your permission, the app uses your precise location to show you on the map, plan routes and guide you. While you are navigating, guidance continues with the screen off and a notification is shown. Your position is sent to the map, route, traffic and weather services listed below when they need it to answer. We do not keep a history of where you have been on our servers.</p>
+
+<h2>Using the app without an account</h2>
+<p>You can use the app as a guest. Your truck details, saved places, recent destinations, customer notes and visits, load paper details and settings stay on your phone. If backup is turned on in your phone's Google settings, Android may include app data in your own device backup.</p>
+
+<h2>If you sign in with Google</h2>
+<p>We receive your name, email address and account ID. The app backs up your truck details, settings, saved places, saved addresses, saved runs, recent destinations and routes, avoided roads, parking reports, the truck entrances you marked, your customers with your visits (arrival and leaving times, dock number), dock notes, sent route links and your last load paper details to your private cloud storage (Google Firebase), so they return on a new phone. This happens by itself while the app is open. Only your account can open that backup; other drivers never see your notes or visits. Your choices for Gemini, voice questions, sharing and crash reports are not copied to another phone.</p>
+
+<h2>What other drivers can see</h2>
 <ul>
-<li><b>HERE</b> — route origin/destination/stop coordinates, truck
-dimensions/weight, and address search text, to calculate truck routes,
-toll estimates and exact addresses.</li>
-<li><b>OpenStreetMap / Valhalla / Nominatim</b> — the same coordinates
-and search text when the free fallback is used.</li>
-<li><b>Open-Meteo</b> — route-area coordinates for weather along route.</li>
-<li><b>U.S. CBP</b> — public border wait feed; no personal data sent.</li>
-<li><b>Google Firebase</b> — sign-in and, if signed in, the cloud
-backup described above.</li>
-<li>Map tiles are loaded from OpenFreeMap and Esri, which receive
-standard request data such as IP address.</li>
+<li><b>Truck parking:</b> if you are signed in and report how full a truck stop is, other signed-in drivers see the report and its time. The app stops showing it after 3 hours.</li>
+<li><strong>Shared routes:</strong> only when you make a link. Anyone who has the link can see your first name, the start, stops and destination, the distance, and what you left turned on: main road points, avoided roads, truck entrances and your note. If the route starts at your position, that spot is sent only if you turn it on. The link closes after 2 days, or earlier when you stop it. Your live location is never shared.</li>
+<li><b>Truck entrances:</b> if you are signed in and choose “Save and share with drivers” for an entrance you marked, other signed-in drivers see the location of that address and its entrance. It has no end date. You can take it back with “Remove my marks” or “Remove what I shared”.</li>
+<li><b>Customer information:</b> only if you turn sharing on. Other signed-in drivers see the customer's location, number of visits, average waiting time, whether overnight parking is allowed, and the truck entrance if you marked it. Your notes are never shared.</li>
 </ul>
-<h2>Data stored on your phone</h2>
-<p>Saved places, truck profile, recent destinations, parking reports,
-app settings and cached routes/searches are stored on your device.
-Uninstalling the app removes them (cloud backup, if you signed in,
-remains until you delete your account).</p>
+<p>Your name and email are not shown with parking or customer reports.</p>
+
+<h2>Google Gemini</h2>
+<p>Some features use Google's Gemini service:</p>
+<ul>
+<li><b>Truck check</b> runs when you compare routes. It sends your truck's size, weight and number of axles, and each route's time, distance, tolls, delay and road type. It does not send your name, your location or your addresses. You can turn it off in Settings, under Routing.</li>
+<li><b>Load paper reader</b> runs only when you choose a photo or file. It sends the pages you choose, which may include company names, addresses, dates and load numbers. The app deletes its own temporary copy of the photo after reading it.</li>
+<li><b>Voice questions</b> use Gemini only if you choose that option. It sends the words of a question the app did not understand by itself. Your phone's speech service turns your voice into text.</li>
+</ul>
+
+<h2>Other services that receive information</h2>
+<ul>
+<li><b>HERE, TomTom and Trimble:</b> start, destination and stops, your position when a route is recalculated, truck size and weight, dangerous goods choice, places you avoid, and address searches. Used for truck routes, traffic, tolls and addresses.</li>
+<li><b>OpenStreetMap services:</b> map areas and search text, for bridge heights, places and addresses.</li>
+<li><b>Open-Meteo and the U.S. National Weather Service:</b> points along your route, for weather.</li>
+<li><b>Weather for regular routes (optional, off unless you turn it on):</b> the app remembers rough routes and departure times on your phone only, and asks the weather service about those places. You can clear them in Settings.</li>
+<li><b>Road and border agencies</b> (such as 511 services, U.S. CBP and Canada's CBSA): the app downloads public reports. Your route is not sent.</li>
+<li><b>OpenFreeMap and Esri:</b> supply the map pictures for the area you look at or save for offline use.</li>
+<li><b>Google Firebase:</b> sign-in, cloud backup, shared reports, and protection against misuse. Crash reports are sent only if you turn on Automatic crash reports in Settings. They have technical details such as phone model, Android version and what failed.</li>
+<li><b>FormSubmit:</b> if you send a problem report, it emails us your message, details of a recent crash if there was one, your phone model and Android version, the app's log of its last events (no addresses, no positions), the trip only if you turn that on (its addresses, stops, routes, avoided roads and your truck size), and your email address if you are signed in.</li>
+</ul>
+<p>Every internet service also receives your IP address. These companies handle information under their own privacy policies and may process it outside your province, state or country.</p>
+
+<h2>Keeping and deleting your information</h2>
+<ul>
+<li>Removing the app deletes what it stored on your phone.</li>
+<li>If you signed in, your cloud backup stays until you delete your account.</li>
+<li>Delete your account in the app's menu, under account settings. This removes your sign-in, your cloud backup, the reports you shared and the route links you made.</li>
+<li>Problem reports sent by email are separate. Ask us to delete them.</li>
+</ul>
+
+<h2>Security</h2>
+<p>Information is encrypted while it is sent. No system is perfectly secure, so please do not put sensitive personal information in notes or problem reports.</p>
+
 <h2>Children</h2>
-<p>The app is for professional drivers and is not directed at children.</p>
+<p>The app is for professional drivers and is not meant for children.</p>
+
 <h2>Changes and contact</h2>
-<p>If this policy changes, the updated version will be posted at this
-address. Questions: use the developer contact email on the app's
-Google Play listing.</p>
+<p>If this policy changes, the new version will be posted here with a new date. To ask a question, or to see, correct or delete your information, use the developer contact email on the app's Google Play page.</p>
 </body></html>
